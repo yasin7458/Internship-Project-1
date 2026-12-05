@@ -4,15 +4,13 @@ A modern, responsive personal portfolio website built with **HTML, CSS, and Java
 
 ## Preview
 
-Add a screenshot of your website to the repository (for example, `images/portfolio-preview.png`) and update this section:
-
-```md
-![Portfolio Website Preview](image/portfolio-preview.png)
-```
+![Desktop View](image/portfolio-preview.png)
 
 ## Features
 
 - Clean, modern portfolio layout
+- Fixed full-page background image while the content scrolls
+- Smooth page-load and scroll animations
 - Responsive design for desktop, tablet, and mobile screens
 - Mobile navigation menu
 - About section with Skills, Experience, and Education tabs
@@ -25,7 +23,7 @@ Add a screenshot of your website to the repository (for example, `images/portfol
 ## Built With
 
 - **HTML5** — website structure
-- **CSS3** — styling, layout, and responsive design
+- **CSS3** — styling, animations, layout, and responsive design
 - **JavaScript (Vanilla JS)** — menu, tabs, and form interactions
 
 ## Project Structure
@@ -36,14 +34,24 @@ portfolio/
 ├── index.html
 ├── style.css
 ├── script.js
-└── images/
-    ├── profile-image.png
-    ├── work-1.png
-    ├── work-2.png
-    └── work-3.png
+├── images/
+│   ├── user.png
+│   ├── work-1.png
+│   ├── work-2.png
+│   ├── work-3.png
+│   ├── work-4.png
+│   └── my-cv.pdf
+└── screenshots/
+    ├── desktop.png
+    ├── tablet.png
+    ├── mobile.png
+    ├── about.png
+    ├── services.png
+    ├── portfolio.png
+    └── contact.png
 ```
 
-> Keep your actual image filenames in the `images` folder and update the paths in `index.html` if they are different.
+> Keep your actual file names in the `images` and `screenshots` folders, and update the paths in `index.html` and this README if they are different.
 
 ## Getting Started
 
