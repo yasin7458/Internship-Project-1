@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yasin Mithani | Frontend Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Header Section -->
+
+    <div id="header">
+
+        <div class="container">
+
+            <nav>
+
+                <h2 class="logo">YASIN<span>.</span></h2>
+
+                <ul id="sidemenu">
+
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+
+                </ul>
+
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+
+            </nav>
+
+            <div class="header-text">
+
+                <p>Frontend Developer</p>
+
+                <h1>
+                    Hi, I'm <span>Yasin</span><br>
+                    Mithani From India
+                </h1>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- About Section -->
+
+    <div id="about">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="about-col-1">
+
+                    <img src="image/about-user.png"  alt="Yasin Mithani">
+
+                </div>
+
+                <div class="about-col-2">
+
+                    <h1 class="sub-title">About Me</h1>
+
+                    <p>
+                        I am a passionate Frontend Developer who loves
+                        creating modern, responsive and user-friendly
+                        websites. I enjoy turning creative ideas into
+                        interactive digital experiences using HTML,
+                        CSS and JavaScript.
+                    </p>
+
+                    <div class="tab-titles">
+
+                        <p class="tab-links active-link"
+                            onclick="opentab('skills')">
+                            Skills
+                        </p>
+
+                        <p class="tab-links"
+                            onclick="opentab('experience')">
+                            Experience
+                        </p>
+
+                        <p class="tab-links"
+                            onclick="opentab('education')">
+                            Education
+                        </p>
+
+                    </div>
+
+
+                    <!-- Skills Tab -->
+
+                    <div class="tab-contents active-tab" id="skills">
+
+                        <ul>
+
+                            <li>
+                                <span>Frontend Development</span><br>
+                                HTML, CSS, JavaScript, React.js
+                            </li>
+
+                            <li>
+                                <span>UI Libraries</span><br>
+                                Bootstrap, GSAP, Swiper.js
+                            </li>
+
+                            <li>
+                                <span>Backend Development</span><br>
+                                Node.js, Express.js, MongoDB
+                            </li>
+
+                            <li>
+                                <span>Programming</span><br>
+                                C, C++, Data Structures
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <!-- Experience Tab -->
+
+                    <div class="tab-contents" id="experience">
+
+                        <ul>
+
+                            <li>
+                                <span>Frontend Developer</span><br>
+                                SYNTECXHUB
+                            </li>
+
+                            <li>
+                                <span>Web Development</span><br>
+                                Personal Projects
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <!-- Education Tab -->
+
+                    <div class="tab-contents" id="education">
+
+                        <ul>
+
+                            <li>
+                                <span>2025 - Present</span><br>
+                                Full Stack Development Course
+                            </li>
+
+                            <li>
+                                <span>2023 - 2025</span><br>
+                                12th Science A Group
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Services Section -->
+
+    <div id="services">
+
+        <div class="container">
+
+            <h1 class="sub-title">My Services</h1>
+
+            <div class="services-list">
+
+                <div>
+
+                    <i class="fa-solid fa-code"></i>
+
+                    <h2>Web Design</h2>
+
+                    <p>
+                        Creating modern and visually attractive
+                        website designs with clean layouts.
+                    </p>
+
+                    <a href="#contact">Learn more</a>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fa-solid fa-crop-simple"></i>
+
+                    <h2>Frontend Development</h2>
+
+                    <p>
+                        Building responsive and interactive
+                        websites using modern frontend technologies.
+                    </p>
+
+                    <a href="#contact">Learn more</a>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fa-brands fa-app-store"></i>
+
+                    <h2>Web Applications</h2>
+
+                    <p>
+                        Developing dynamic web applications
+                        with interactive user experiences.
+                    </p>
+
+                    <a href="#contact">Learn more</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Portfolio Section -->
+
+    <div id="portfolio">
+
+        <div class="container">
+
+            <h1 class="sub-title">My Work</h1>
+
+            <div class="work-list">
+
+
+                <!-- Project 1 -->
+
+                <div class="work">
+
+                    <img src="image/work-1.jpg" alt="Student Management System">
+
+                    <div class="layer">
+
+                        <h3>Student Management System</h3>
+
+                        <p>
+                            A student management application
+                            built using React and JSON Server.
+                        </p>
+
+                        <a href="https://student-management-system-gamma-sooty.vercel.app/"
+                            target="_blank">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Project 2 -->
+
+                <div class="work">
+
+                    <img src="image/work-2.jpg" alt="Ecommerce Website">
+
+                    <div class="layer">
+
+                        <h3>E-commerce Website</h3>
+
+                        <p>
+                            A modern ecommerce website
+                            developed using HTML, CSS and JavaScript.
+                        </p>
+
+                        <a href="https://e-commerce-tau-two-70.vercel.app/"
+                            target="_blank">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Project 3 -->
+
+                <div class="work">
+
+                    <img src="image/work-3.jpg" alt="Quiz Application">
+
+                    <div class="layer">
+
+                        <h3>Quiz Application</h3>
+
+                        <p>
+                            An interactive quiz application
+                            created using HTML, CSS and JavaScript.
+                        </p>
+
+                        <a href="https://quiz-4ht2gfy8m-me-1b4d.vercel.app/"
+                            target="_blank">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Project 4 -->
+
+                <div class="work">
+
+                    <img src="image/work-4.jpg" alt="GSAP Motion Experience">
+
+                    <div class="layer">
+
+                        <h3>GSAP Motion Experience</h3>
+
+                        <p>
+                            An interactive animation experience
+                            developed using GSAP.
+                        </p>
+
+                        <a href="https://github.com/yasin7458/GSAP-Experience"
+                            target="_blank">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <a href="https://github.com/yasin7458"
+                target="_blank"
+                class="btn">
+                See More
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- Contact Section -->
+
+    <div id="contact">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="contact-left">
+
+                    <h1 class="sub-title">Contact Me</h1>
+
+                    <p>
+                        <i class="fa-solid fa-paper-plane"></i>
+                        yasin7458@gmail.com
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-phone"></i>
+                        +91 XXXXXXXXXX
+                    </p>
+
+
+                    <div class="social-icons">
+
+                        <a href="https://www.linkedin.com/in/yashin-mithani-7421093ab/"
+                            target="_blank">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+
+                        <a href="https://github.com/yasin7458"
+                            target="_blank">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+
+                    </div>
+
+
+                    <a href="images/my-cv.pdf"
+                        download
+                        class="btn btn2">
+                        Download CV
+                    </a>
+
+                </div>
+
+
+                <div class="contact-right">
+
+                    <form id="contact-form">
+
+                        <input type="text"
+                            name="Name"
+                            placeholder="Your Name"
+                            required>
+
+                        <input type="email"
+                            name="Email"
+                            placeholder="Your Email"
+                            required>
+
+                        <textarea name="Message"
+                            rows="6"
+                            placeholder="Your Message"
+                            required></textarea>
+
+                        <button type="submit" class="btn btn2">
+                            Submit
+                        </button>
+
+                    </form>
+
+                    <span id="message"></span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer -->
+
+        <div class="copyright">
+
+            <p>
+                Copyright © 2026 Yasin Mithani.
+                Made with <i class="fa-solid fa-heart"></i>
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
